@@ -231,7 +231,7 @@ export default function Dashboard() {
             <div className="bg-blue-600 p-2 rounded-lg">
               <LayoutDashboard className="w-6 h-6 text-white" />
             </div>
-            <h1 className="text-xl font-bold text-slate-900 hidden md:block">QUẢN LÝ HỆ THỐNG KARAOKE</h1>
+            <h1 className="text-xl font-bold text-slate-900 hidden md:block">HỆ THỐNG QUẢN LÝ BÁN HÀNG</h1>
           </div>
           <div className="flex items-center gap-2 md:gap-4">
             <div className="hidden sm:flex flex-col items-end mr-2">
